@@ -1,0 +1,33 @@
+{
+  "name": "demex-soporte-demo",
+  "version": "1.0.0",
+  "description": "Video Demo Portal Corporativo DEMEX",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render PortalDEMEXDemo ../Demex_Soporte_Demo.mp4",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.453",
+    "@remotion/google-fonts": "4.0.453",
+    "@remotion/media": "4.0.453",
+    "@remotion/transitions": "4.0.453",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.453"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.453",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true
+}
